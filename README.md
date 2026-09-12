@@ -27,12 +27,11 @@ I'm working through a self-directed RAG curriculum: the Hugging Face LLM course,
 **🔧 Mini-RAG App**
 A production-style RAG backend: FastAPI + Docker, PostgreSQL with pgvector, Qdrant, async task processing, and monitoring with Prometheus/Grafana.
 `FastAPI` · `Docker` · `PostgreSQL` · `Qdrant` · `Cohere`
-[github.com/mohamed-hisham1/mini-rag-app](https://github.com/mohamed-hisham1/mini-rag-app)
+
 
 **🏛️ Muqaddimah** 
 A clean-room RAG system testing Ibn Khaldun's theory of dynastic decline across six historical texts spanning the Ottoman, Roman, Mongol, and Moorish Spain periods. Built to develop real intuition — chunk size trade-offs, embedding model selection, cross-book retrieval validation — before adding generation and hallucination-detection testing.
 `sentence-transformers` · `FAISS` · `Python`
-🔗 [github.com/mohamed-hisham1/asabiyyah-civilization-rag](https://github.com/mohamed-hisham1/asabiyyah-civilization-rag)
 
 **🌾 Crop Prediction System**
 ML application predicting optimal crops from soil and environmental conditions.
