@@ -6,6 +6,16 @@
   <img alt="Typing animation: RAG systems, FastAPI + Docker, vector databases, open to junior AI engineer roles" src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=36BCF7&center=true&vCenter=true&width=640&lines=RAG+Systems+%26+LLM+Applications;FastAPI+%2B+Docker+%2B+Vector+Databases;Open+to+Junior+AI+%2F+ML+Engineer+roles" />
 </p>
 
+<!-- Stats dashboard (public services: if a card breaks, just delete its <td> line) -->
+<div align="center">
+<table>
+  <tr>
+    <td><img alt="Mohamed Hisham's GitHub stats" src="https://github-stats-alpha.vercel.app/api?username=mohamed-hisham1&cc=0d1117&tc=36bcf7&ic=7b2fff&bc=0d1117" /></td>
+    <td><img alt="Mohamed Hisham's contribution streak" src="https://streak-stats.demolab.com/?user=mohamed-hisham1&theme=radical&hide_border=true" /></td>
+  </tr>
+</table>
+</div>
+
 ---
 
 ## 👋 Overview
