@@ -1,97 +1,122 @@
-# Mohamed Hisham
+<!-- Header banner -->
+<img width="100%" alt="Mohamed Hisham — AI Engineer | RAG Systems" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Mohamed%20Hisham&fontSize=48&animation=fadeIn&fontAlignY=38&desc=Aspiring%20AI%20Engineer%20%7C%20RAG%20Systems%20%26%20LLM%20Applications&descAlignY=58&descSize=18" />
 
-**Aspiring AI Engineer | Building RAG Systems & LLM Applications**
+<!-- Typing animation -->
+<p align="center">
+  <img alt="Typing animation: RAG systems, FastAPI + Docker, vector databases, open to junior AI engineer roles" src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=36BCF7&center=true&vCenter=true&width=640&lines=RAG+Systems+%26+LLM+Applications;FastAPI+%2B+Docker+%2B+Vector+Databases;Open+to+Junior+AI+%2F+ML+Engineer+roles" />
+</p>
 
 ---
 
 ## 👋 Overview
 
-I'm a Senior year Computer Science student at El Shorouk Academy (Cairo), graduating in 2027, working toward a junior AI engineer role. My focus right now is retrieval-augmented generation — how chunking strategy, embedding model choice, and vector search design actually affect what a system retrieves, not just wiring frameworks together. I pair that with backend engineering — FastAPI, Docker, and vector databases — so what I build could realistically run in production, not just live in a notebook.
+I'm a senior-year Computer Science student at El Shorouk Academy (Cairo), graduating in 2027, working toward a junior AI engineer role.
 
-I'm working through a self-directed RAG curriculum: the Hugging Face LLM course, two RAG systems built from scratch, and next, LangChain/LangGraph for agentic orchestration.
+- **Focus:** retrieval-augmented generation: how chunking, embedding model choice, and vector search design affect what a system actually retrieves
+- **Backend:** FastAPI, Docker, and vector databases, so what I build can realistically run in production, not just in a notebook
+- **Learning path:** Hugging Face LLM course ✅ → two RAG systems built from scratch ✅ → LangChain/LangGraph for agentic orchestration 🔄
 
 ---
 
 ## 🚀 What I Build
 
-- **RAG systems** — chunking, embedding, and retrieval pipelines built and evaluated from scratch, not just framework calls
-- **LLM-backed backend services** — FastAPI + Docker APIs serving retrieval and generation
-- **Vector search infrastructure** — FAISS, pgvector, and Qdrant for semantic retrieval at different scales
-- **Classification & ML models** — earlier work in predictive modeling and data pipelines
+- **RAG systems:** chunking, embedding, and retrieval pipelines built and evaluated from scratch
+- **LLM-backed backend services:** FastAPI + Docker APIs serving retrieval and generation
+- **Vector search infrastructure:** FAISS, pgvector, and Qdrant at different scales
+- **ML models:** classification and predictive modeling with data pipelines
 
 ---
 
 ## 📌 Featured Work
 
-
-**🔧 Mini-RAG App**
+### 🔧 [Mini-RAG App](https://github.com/mohamed-hisham1/REPO_NAME_HERE)
 A production-style RAG backend: FastAPI + Docker, PostgreSQL with pgvector, Qdrant, async task processing, and monitoring with Prometheus/Grafana.
-`FastAPI` · `Docker` · `PostgreSQL` · `Qdrant` · `Cohere`
 
+`FastAPI` · `Docker` · `PostgreSQL` · `pgvector` · `Qdrant` · `Cohere`
 
-**🏛️ Muqaddimah** 
-A clean-room RAG system testing Ibn Khaldun's theory of dynastic decline across six historical texts spanning the Ottoman, Roman, Mongol, and Moorish Spain periods. Built to develop real intuition — chunk size trade-offs, embedding model selection, cross-book retrieval validation — before adding generation and hallucination-detection testing.
-`sentence-transformers` · `FAISS` · `Python`
+### 🏛️ [Muqaddimah](https://github.com/mohamed-hisham1/REPO_NAME_HERE)
+A clean-room RAG system testing Ibn Khaldun's theory of dynastic decline across six historical texts (Ottoman, Roman, Mongol, and Moorish Spain periods). Built to develop real intuition: chunk-size trade-offs, embedding model selection, forced per-book retrieval, and hallucination-resistance testing.
 
-**🌾 Crop Prediction System**
-ML application predicting optimal crops from soil and environmental conditions.
+`sentence-transformers` · `FAISS` · `Groq` · `Python`
 
-**💧 Water Potability Analysis**
-Classification model predicting water safety from water quality parameters.
+### More projects
 
-*Also shipped: **AutoPulse** (hackathon 2nd place), **Plantify** (co-developed plant-care app), and a Karpathy-style GPT-from-scratch notebook.*
-
----
-
-## 📚 Continuous Learning
-
-**Currently expanding my skills in:**
-- *LangChain & LangGraph for agentic orchestration*
-- *Multi-book RAG retrieval and hallucination detection with Groq*
-- *Deployment: pgvector, FastAPI background tasks, GitHub Actions CI*
+| Project | What it is | Link |
+|---|---|---|
+| 🧠 **GPT from Scratch** | Karpathy-style GPT built and trained in a notebook | [Repo](https://github.com/mohamed-hisham1/gpt_from_scratch) |
+| 🏆 **AutoPulse** | Hackathon project, **2nd place** | [Repo](https://github.com/mohamed-hisham1/REPO_NAME_HERE) |
+| 🌱 **Plantify** | Plant-care app (co-developed) | [Repo](https://github.com/mohamed-hisham1/REPO_NAME_HERE) |
+| 🌾 **Crop Prediction** | Predicts optimal crops from soil and environmental conditions | [Repo](https://github.com/mohamed-hisham1/REPO_NAME_HERE) |
+| 💧 **Water Potability** | Classifies water safety from quality parameters | [Repo](https://github.com/mohamed-hisham1/REPO_NAME_HERE) |
 
 ---
 
-## 🤝 Collaboration & Opportunities
+## 📚 Currently Learning
 
-I am open to:
+- LangChain & LangGraph for agentic orchestration
+- Multi-book RAG retrieval and hallucination detection with Groq
+- Cloud deployment for RAG backends (free-tier hosting, CI with GitHub Actions)
+
+---
+
+## 🛠 Tech Stack
+
+<p>
+  <img alt="Python, PyTorch, scikit-learn, C#, FastAPI, Docker, PostgreSQL, Git, GitHub Actions, Prometheus, Grafana" src="https://skillicons.dev/icons?i=py,pytorch,sklearn,cs,fastapi,docker,postgres,git,githubactions,prometheus,grafana" />
+</p>
+
+**LLMs & RAG**
+
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Sentence Transformers](https://img.shields.io/badge/Sentence%20Transformers-00897B?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Cohere](https://img.shields.io/badge/Cohere-39594D?style=for-the-badge)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
+
+**Vector Stores**
+
+![FAISS](https://img.shields.io/badge/FAISS-4285F4?style=for-the-badge)
+![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white)
+
+**ML & Languages:** Python · Deep Learning · NLP · Computer Vision · SQL · C#
+
+---
+
+## 📊 GitHub Stats
+
+<!-- Public instance can be rate-limited; if the card breaks, self-host or generate via GitHub Actions -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=mohamed-hisham1&show_icons=true&theme=radical&hide_border=true" />
+    <img alt="Mohamed Hisham's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=mohamed-hisham1&show_icons=true&theme=default&hide_border=true" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamed-hisham1&layout=compact&theme=radical&hide_border=true" />
+    <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamed-hisham1&layout=compact&theme=default&hide_border=true" />
+  </picture>
+</p>
+
+<!-- Contribution snake: generated by .github/workflows/snake.yml (Platane/snk) -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mohamed-hisham1/mohamed-hisham1/output/github-snake-dark.svg" />
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/mohamed-hisham1/mohamed-hisham1/output/github-snake.svg" />
+  </picture>
+</p>
+
+---
+
+## 🤝 Open To
+
 - **Junior AI / ML Engineer roles**
-- **Freelance or contract RAG & LLM application projects**
+- **Freelance or contract RAG & LLM projects**
 - **Open-source contributions and technical collaborations**
 
 ---
 
-## 🛠 Technical Skills
+## 🌐 Connect
 
-### LLMs & RAG Engineering
-![RAG](https://img.shields.io/badge/RAG-FF6F00?style=for-the-badge)
-![LLMs](https://img.shields.io/badge/LLMs-8E24AA?style=for-the-badge)
-![FAISS](https://img.shields.io/badge/FAISS-4285F4?style=for-the-badge)
-![Sentence Transformers](https://img.shields.io/badge/Sentence%20Transformers-00897B?style=for-the-badge)
-![Deep Learning](https://img.shields.io/badge/Deep%20Learning-6A1B9A?style=for-the-badge)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamedd-hisham1) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mohamed.hiisham@outlook.com)
 
-### Backend Development
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-### Databases & Vector Stores
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
-
-### DevOps & Infrastructure
-![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-
-### Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
-
----
-
-### 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamedd-hisham1) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mohamed.hiisham@outlook.com)
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" />
