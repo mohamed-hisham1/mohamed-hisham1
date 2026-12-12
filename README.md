@@ -24,6 +24,12 @@
   <img alt="Typing animation: RAG systems, FastAPI + Docker, vector databases, open to junior AI engineer roles" src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=36BCF7&center=true&vCenter=true&width=640&lines=RAG+Systems+%26+LLM+Applications;FastAPI+%2B+Docker+%2B+Vector+Databases;Open+to+Junior+AI+%2F+ML+Engineer+roles" />
 </p>
 
+<!-- Streak card (auto-generated via .github/workflows/streak.yml -> streak.svg) -->
+<div align="center">
+  <img alt="Mohamed Hisham's contribution streak" src="https://raw.githubusercontent.com/mohamed-hisham1/mohamed-hisham1/main/streak.svg" />
+</div>
+<br />
+
 ---
 
 ## 👋 Overview
