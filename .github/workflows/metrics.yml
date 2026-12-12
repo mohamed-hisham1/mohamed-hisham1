@@ -1,21 +1,44 @@
-name: Metrics
+name: Update GitHub Stats Cards
 on:
   schedule:
-    # Runs once every day at midnight UTC
     - cron: "0 0 * * *"
   workflow_dispatch:
 
 jobs:
-  github-metrics:
+  build:
     runs-on: ubuntu-latest
     permissions:
       contents: write
     steps:
-      - uses: lowlighter/metrics@latest
+      - uses: actions/checkout@v4
+
+      - name: Generate GitHub Stats SVG
+        uses: rymndhng/github-readme-stats-action@v1.0.2
         with:
           token: ${{ secrets.METRICS_TOKEN }}
-          user: mohamed-hisham1
-          template: classic
-          filename: github-metrics.svg
-          base: header, activity, community, repositories, metadata
-          config_timezone: Africa/Cairo
+          username: mohamed-hisham1
+          path: stats.svg
+          options: >
+            show_icons=true&
+            bg_color=0d1117&
+            title_color=36bcf7&
+            text_color=c9d1d9&
+            icon_color=7b2fff&
+            border_color=0d1117
+
+      - name: Generate Streak Stats SVG
+        uses: DenverCoder1/github-readme-streak-stats-action@v1.0.1
+        with:
+          username: mohamed-hisham1
+          theme: radical
+          hide_border: true
+          out_path: streak.svg
+
+      - name: Commit SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git rm -f github-metrics.svg || true
+          git add stats.svg streak.svg
+          git diff --staged --quiet || git commit -m "chore: update GitHub stats SVGs"
+          git push
