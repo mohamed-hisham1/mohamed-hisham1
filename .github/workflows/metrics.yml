@@ -1,23 +1,113 @@
-name: Metrics
+name: Update Streak Card
 on:
   schedule:
     - cron: "0 0 * * *"
   workflow_dispatch:
 
 jobs:
-  github-metrics:
+  streak:
     runs-on: ubuntu-latest
     permissions:
       contents: write
     steps:
-      - uses: lowlighter/metrics@latest
-        with:
-          token: ${{ secrets.METRICS_TOKEN }}
-          user: mohamed-hisham1
-          template: classic
-          filename: github-metrics.svg
-          base: repositories, activity
-          languages: true
-          languages_indepth: true
-          isocalendar: true
-          config_timezone: Africa/Cairo
+      - uses: actions/checkout@v4
+
+      - name: Generate Streak SVG
+        env:
+          GH_TOKEN: ${{ secrets.METRICS_TOKEN }}
+        run: |
+          python3 - << 'EOF'
+          import os, json, urllib.request
+          from datetime import datetime, timedelta
+
+          token = os.environ["GH_TOKEN"]
+          user = "mohamed-hisham1"
+          query = """
+          query($login: String!) {
+            user(login: $login) {
+              createdAt
+              contributionsCollection {
+                contributionCalendar {
+                  totalContributions
+                  weeks {
+                    contributionDays {
+                      date
+                      contributionCount
+                    }
+                  }
+                }
+              }
+            }
+          }
+          """
+          req = urllib.request.Request(
+              "https://api.github.com/graphql",
+              data=json.dumps({"query": query, "variables": {"login": user}}).encode(),
+              headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"}
+          )
+          data = json.loads(urllib.request.urlopen(req).read())["data"]["user"]
+          cal = data["contributionsCollection"]["contributionCalendar"]
+          days = [d for w in cal["weeks"] for d in w["contributionDays"]]
+          days.sort(key=lambda x: x["date"])
+
+          total = cal["totalContributions"]
+          longest = cur = 0
+          l_start = l_end = c_start = ""
+          tmp = 0
+          t_start = ""
+
+          for d in days:
+              if d["contributionCount"] > 0:
+                  if tmp == 0:
+                      t_start = d["date"]
+                  tmp += 1
+                  if tmp > longest:
+                      longest = tmp
+                      l_start, l_end = t_start, d["date"]
+              else:
+                  tmp = 0
+
+          today = days[-1]["date"]
+          yesterday = days[-2]["date"] if len(days) > 1 else today
+          idx = len(days) - 1
+          if days[idx]["contributionCount"] == 0 and idx > 0 and days[idx-1]["contributionCount"] > 0:
+              idx -= 1
+          c_end = days[idx]["date"]
+          while idx >= 0 and days[idx]["contributionCount"] > 0:
+              cur += 1
+              c_start = days[idx]["date"]
+              idx -= 1
+
+          def fmt(s):
+              return datetime.strptime(s, "%Y-%m-%d").strftime("%b %-d, %Y") if s else "-"
+
+          cur_range = f"{fmt(c_start)} - {fmt(c_end)}" if cur > 0 else fmt(today)
+          long_range = f"{fmt(l_start)} - {fmt(l_end)}" if longest > 0 else "-"
+          tot_range = f"{fmt(days[0]['date'])} - Present"
+
+          svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195">
+            <rect width="495" height="195" rx="4.5" fill="#141321"/>
+            <line x1="165" y1="28" x2="165" y2="170" stroke="#e4e2e2" stroke-width="1"/>
+            <line x1="330" y1="28" x2="330" y2="170" stroke="#e4e2e2" stroke-width="1"/>
+            <text x="82.5" y="75" fill="#fe428e" font-family="Segoe UI, Ubuntu, sans-serif" font-size="28" font-weight="700" text-anchor="middle">{total:,}</text>
+            <text x="82.5" y="112" fill="#fe428e" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Total Contributions</text>
+            <text x="82.5" y="144" fill="#a9fef7" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" text-anchor="middle">{tot_range}</text>
+            <circle cx="247.5" cy="71" r="40" fill="none" stroke="#fe428e" stroke-width="5"/>
+            <text x="247.5" y="81" fill="#f8d847" font-family="Segoe UI, Ubuntu, sans-serif" font-size="28" font-weight="700" text-anchor="middle">{cur}</text>
+            <text x="247.5" y="138" fill="#f8d847" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Current Streak</text>
+            <text x="247.5" y="166" fill="#a9fef7" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" text-anchor="middle">{cur_range}</text>
+            <text x="412.5" y="75" fill="#fe428e" font-family="Segoe UI, Ubuntu, sans-serif" font-size="28" font-weight="700" text-anchor="middle">{longest}</text>
+            <text x="412.5" y="112" fill="#fe428e" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="400" text-anchor="middle">Longest Streak</text>
+            <text x="412.5" y="144" fill="#a9fef7" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" text-anchor="middle">{long_range}</text>
+          </svg>'''
+          with open("streak.svg", "w") as f:
+              f.write(svg)
+          EOF
+
+      - name: Commit streak.svg
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add streak.svg
+          git diff --staged --quiet || git commit -m "chore: update streak card"
+          git push
