@@ -26,7 +26,7 @@
 
 <!-- Streak card (auto-generated via .github/workflows/streak.yml -> streak.svg) -->
 <div align="center">
-  <img alt="Mohamed Hisham's contribution streak" src="streak.svg" />
+  <img alt="Mohamed Hisham's contribution streak" src="github-metrics.svg" />
 </div>
 <br />
 
