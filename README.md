@@ -1,15 +1,28 @@
 <!-- Header banner -->
 <img width="100%" alt="Mohamed Hisham — AI Engineer | RAG Systems" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Mohamed%20Hisham&fontSize=48&animation=fadeIn&fontAlignY=38&desc=Aspiring%20AI%20Engineer%20%7C%20RAG%20Systems%20and%20LLM%20Applications&descAlignY=58&descSize=18" />
 
+<h3 align="center">Mohamed Hisham</h3>
+<h4 align="center">Aspiring AI Engineer | RAG Systems &amp; LLM Applications</h4>
+<div align="center">
+  <code>Senior CS Student (Cairo, '27) · FastAPI + Docker · FAISS / pgvector / Qdrant</code>
+  <br />
+  RAG &amp; LLM Systems:
+  <a href="https://github.com/mohamed-hisham1/REPO_NAME_HERE">Mini-RAG App</a> |
+  <a href="https://github.com/mohamed-hisham1/REPO_NAME_HERE">Muqaddimah</a> |
+  <a href="https://github.com/mohamed-hisham1/gpt_from_scratch">GPT from Scratch</a>
+  <br />
+  ML &amp; Applied Projects:
+  <a href="https://github.com/mohamed-hisham1/REPO_NAME_HERE">AutoPulse (2nd Place)</a> |
+  <a href="https://github.com/mohamed-hisham1/REPO_NAME_HERE">Plantify</a> |
+  <a href="https://github.com/mohamed-hisham1/REPO_NAME_HERE">Crop Prediction</a> |
+  <a href="https://github.com/mohamed-hisham1/REPO_NAME_HERE">Water Potability</a>
+</div>
+<br />
+
 <!-- Typing animation -->
 <p align="center">
   <img alt="Typing animation: RAG systems, FastAPI + Docker, vector databases, open to junior AI engineer roles" src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=36BCF7&center=true&vCenter=true&width=640&lines=RAG+Systems+%26+LLM+Applications;FastAPI+%2B+Docker+%2B+Vector+Databases;Open+to+Junior+AI+%2F+ML+Engineer+roles" />
 </p>
-
-<!-- GitHub metrics (auto-generated via .github/workflows/metrics.yml) -->
-<div align="center">
-  <img alt="Mohamed Hisham's GitHub metrics" src="https://raw.githubusercontent.com/mohamed-hisham1/mohamed-hisham1/main/github-metrics.svg" />
-</div>
 
 ---
 
